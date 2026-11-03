@@ -2,7 +2,7 @@
   "protocol": "Pauran",
   "version": "v2",
   "base_year": 2010,
-  "data_source": "World Bank \u2013 Commodity Markets Outlook (Pink Sheet), Monthly Indices",
+  "data_source": "World Bank – Commodity Markets Outlook (Pink Sheet), Monthly Indices",
   "weights": {
     "Energy": 0.2,
     "Food": 0.4,
@@ -10,10 +10,10 @@
     "Precious_Metals": 0.1
   },
   "smoothing": "3-month moving average",
-  "generated_at": "2026-08-09T08:33:38Z",
+  "generated_at": "2026-11-03T21:41:13Z",
   "period_start": "1960-03",
-  "period_end": "2026-07",
-  "total_months": 797,
+  "period_end": "2026-10",
+  "total_months": 800,
   "data": [
     {
       "Date": "1960-03",
@@ -112,7 +112,7 @@
       "Metals": 12.2,
       "Precious_Metals": 3.3,
       "Pauran_raw": 12.850000000000001,
-      "Pauran": 12.646666666666667
+      "Pauran": 12.646666666666668
     },
     {
       "Date": "1961-02",
@@ -166,7 +166,7 @@
       "Metals": 12.4,
       "Precious_Metals": 3.3,
       "Pauran_raw": 13.31,
-      "Pauran": 13.459999999999999
+      "Pauran": 13.46
     },
     {
       "Date": "1961-08",
@@ -184,7 +184,7 @@
       "Metals": 12.4,
       "Precious_Metals": 3.3,
       "Pauran_raw": 13.03,
-      "Pauran": 13.163333333333332
+      "Pauran": 13.163333333333334
     },
     {
       "Date": "1961-10",
@@ -202,7 +202,7 @@
       "Metals": 12.3,
       "Precious_Metals": 3.3,
       "Pauran_raw": 13.2,
-      "Pauran": 13.076666666666668
+      "Pauran": 13.076666666666666
     },
     {
       "Date": "1961-12",
@@ -274,7 +274,7 @@
       "Metals": 12.2,
       "Precious_Metals": 3.4,
       "Pauran_raw": 13.16,
-      "Pauran": 13.200000000000003
+      "Pauran": 13.200000000000001
     },
     {
       "Date": "1962-08",
@@ -310,7 +310,7 @@
       "Metals": 12.2,
       "Precious_Metals": 3.5,
       "Pauran_raw": 13.33,
-      "Pauran": 13.170000000000002
+      "Pauran": 13.17
     },
     {
       "Date": "1962-12",
@@ -346,7 +346,7 @@
       "Metals": 12.2,
       "Precious_Metals": 3.6,
       "Pauran_raw": 13.74,
-      "Pauran": 13.660000000000002
+      "Pauran": 13.659999999999998
     },
     {
       "Date": "1963-04",
@@ -355,7 +355,7 @@
       "Metals": 12.2,
       "Precious_Metals": 3.6,
       "Pauran_raw": 13.940000000000001,
-      "Pauran": 13.793333333333335
+      "Pauran": 13.793333333333331
     },
     {
       "Date": "1963-05",
@@ -391,7 +391,7 @@
       "Metals": 12.3,
       "Precious_Metals": 3.6,
       "Pauran_raw": 14.05,
-      "Pauran": 14.266666666666667
+      "Pauran": 14.266666666666666
     },
     {
       "Date": "1963-09",
@@ -508,7 +508,7 @@
       "Metals": 15.7,
       "Precious_Metals": 3.6,
       "Pauran_raw": 14.93,
-      "Pauran": 14.639999999999999
+      "Pauran": 14.64
     },
     {
       "Date": "1964-10",
@@ -571,7 +571,7 @@
       "Metals": 16.8,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.54,
-      "Pauran": 15.376666666666667
+      "Pauran": 15.376666666666665
     },
     {
       "Date": "1965-05",
@@ -697,7 +697,7 @@
       "Metals": 18.2,
       "Precious_Metals": 3.6,
       "Pauran_raw": 16.080000000000002,
-      "Pauran": 16.07
+      "Pauran": 16.070000000000004
     },
     {
       "Date": "1966-07",
@@ -706,7 +706,7 @@
       "Metals": 17.6,
       "Precious_Metals": 3.6,
       "Pauran_raw": 16.18,
-      "Pauran": 16.036666666666665
+      "Pauran": 16.03666666666667
     },
     {
       "Date": "1966-08",
@@ -715,7 +715,7 @@
       "Metals": 15.7,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.809999999999999,
-      "Pauran": 16.02333333333333
+      "Pauran": 16.023333333333333
     },
     {
       "Date": "1966-09",
@@ -724,7 +724,7 @@
       "Metals": 15.3,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.41,
-      "Pauran": 15.799999999999997
+      "Pauran": 15.799999999999999
     },
     {
       "Date": "1966-10",
@@ -733,7 +733,7 @@
       "Metals": 16.1,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.370000000000001,
-      "Pauran": 15.53
+      "Pauran": 15.530000000000001
     },
     {
       "Date": "1966-11",
@@ -751,7 +751,7 @@
       "Metals": 15.8,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.280000000000001,
-      "Pauran": 15.336666666666666
+      "Pauran": 15.336666666666668
     },
     {
       "Date": "1967-01",
@@ -760,7 +760,7 @@
       "Metals": 15.9,
       "Precious_Metals": 3.6,
       "Pauran_raw": 15.350000000000001,
-      "Pauran": 15.329999999999998
+      "Pauran": 15.33
     },
     {
       "Date": "1967-02",
@@ -787,7 +787,7 @@
       "Metals": 14.6,
       "Precious_Metals": 3.7,
       "Pauran_raw": 15.01,
-      "Pauran": 15.163333333333332
+      "Pauran": 15.163333333333334
     },
     {
       "Date": "1967-05",
@@ -895,7 +895,7 @@
       "Metals": 15.9,
       "Precious_Metals": 4.7,
       "Pauran_raw": 15.140000000000002,
-      "Pauran": 15.713333333333333
+      "Pauran": 15.713333333333336
     },
     {
       "Date": "1968-05",
@@ -904,7 +904,7 @@
       "Metals": 15.1,
       "Precious_Metals": 5.0,
       "Pauran_raw": 14.930000000000001,
-      "Pauran": 15.35
+      "Pauran": 15.350000000000001
     },
     {
       "Date": "1968-06",
@@ -940,7 +940,7 @@
       "Metals": 15.5,
       "Precious_Metals": 4.9,
       "Pauran_raw": 14.44,
-      "Pauran": 14.456666666666665
+      "Pauran": 14.456666666666669
     },
     {
       "Date": "1968-10",
@@ -1003,7 +1003,7 @@
       "Metals": 17.5,
       "Precious_Metals": 4.7,
       "Pauran_raw": 15.64,
-      "Pauran": 15.426666666666664
+      "Pauran": 15.426666666666668
     },
     {
       "Date": "1969-05",
@@ -1012,7 +1012,7 @@
       "Metals": 17.5,
       "Precious_Metals": 4.7,
       "Pauran_raw": 15.88,
-      "Pauran": 15.659999999999998
+      "Pauran": 15.660000000000002
     },
     {
       "Date": "1969-06",
@@ -1021,7 +1021,7 @@
       "Metals": 18.0,
       "Precious_Metals": 4.4,
       "Pauran_raw": 16.080000000000002,
-      "Pauran": 15.866666666666665
+      "Pauran": 15.866666666666667
     },
     {
       "Date": "1969-07",
@@ -1030,7 +1030,7 @@
       "Metals": 17.9,
       "Precious_Metals": 4.4,
       "Pauran_raw": 15.849999999999998,
-      "Pauran": 15.936666666666666
+      "Pauran": 15.936666666666667
     },
     {
       "Date": "1969-08",
@@ -1048,7 +1048,7 @@
       "Metals": 18.5,
       "Precious_Metals": 4.5,
       "Pauran_raw": 15.84,
-      "Pauran": 15.899999999999999
+      "Pauran": 15.9
     },
     {
       "Date": "1969-10",
@@ -1057,7 +1057,7 @@
       "Metals": 18.6,
       "Precious_Metals": 4.6,
       "Pauran_raw": 16.08,
-      "Pauran": 15.976666666666665
+      "Pauran": 15.976666666666667
     },
     {
       "Date": "1969-11",
@@ -1084,7 +1084,7 @@
       "Metals": 19.3,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.880000000000003,
-      "Pauran": 16.59
+      "Pauran": 16.590000000000003
     },
     {
       "Date": "1970-02",
@@ -1093,7 +1093,7 @@
       "Metals": 19.5,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.94,
-      "Pauran": 16.803333333333335
+      "Pauran": 16.803333333333338
     },
     {
       "Date": "1970-03",
@@ -1111,7 +1111,7 @@
       "Metals": 19.9,
       "Precious_Metals": 4.3,
       "Pauran_raw": 17.18,
-      "Pauran": 17.06
+      "Pauran": 17.060000000000002
     },
     {
       "Date": "1970-05",
@@ -1120,7 +1120,7 @@
       "Metals": 19.2,
       "Precious_Metals": 4.1,
       "Pauran_raw": 17.07,
-      "Pauran": 17.10333333333333
+      "Pauran": 17.103333333333335
     },
     {
       "Date": "1970-06",
@@ -1138,7 +1138,7 @@
       "Metals": 18.0,
       "Precious_Metals": 4.1,
       "Pauran_raw": 16.67,
-      "Pauran": 16.88
+      "Pauran": 16.880000000000003
     },
     {
       "Date": "1970-08",
@@ -1156,7 +1156,7 @@
       "Metals": 17.4,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.35,
-      "Pauran": 16.476666666666667
+      "Pauran": 16.47666666666667
     },
     {
       "Date": "1970-10",
@@ -1210,7 +1210,7 @@
       "Metals": 17.0,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.75,
-      "Pauran": 16.67
+      "Pauran": 16.670000000000005
     },
     {
       "Date": "1971-04",
@@ -1219,7 +1219,7 @@
       "Metals": 17.5,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.78,
-      "Pauran": 16.7
+      "Pauran": 16.700000000000003
     },
     {
       "Date": "1971-05",
@@ -1264,7 +1264,7 @@
       "Metals": 16.8,
       "Precious_Metals": 4.3,
       "Pauran_raw": 16.630000000000003,
-      "Pauran": 16.83
+      "Pauran": 16.830000000000002
     },
     {
       "Date": "1971-10",
@@ -1273,7 +1273,7 @@
       "Metals": 16.8,
       "Precious_Metals": 4.2,
       "Pauran_raw": 16.620000000000005,
-      "Pauran": 16.75
+      "Pauran": 16.750000000000004
     },
     {
       "Date": "1971-11",
@@ -1300,7 +1300,7 @@
       "Metals": 17.5,
       "Precious_Metals": 4.5,
       "Pauran_raw": 17.04,
-      "Pauran": 16.756666666666668
+      "Pauran": 16.75666666666667
     },
     {
       "Date": "1972-02",
@@ -1318,7 +1318,7 @@
       "Metals": 17.8,
       "Precious_Metals": 4.8,
       "Pauran_raw": 17.44,
-      "Pauran": 17.173333333333332
+      "Pauran": 17.173333333333336
     },
     {
       "Date": "1972-04",
@@ -1327,7 +1327,7 @@
       "Metals": 17.9,
       "Precious_Metals": 4.8,
       "Pauran_raw": 17.51,
-      "Pauran": 17.33
+      "Pauran": 17.330000000000002
     },
     {
       "Date": "1972-05",
@@ -1345,7 +1345,7 @@
       "Metals": 16.2,
       "Precious_Metals": 5.7,
       "Pauran_raw": 16.89,
-      "Pauran": 17.189999999999998
+      "Pauran": 17.19
     },
     {
       "Date": "1972-07",
@@ -1354,7 +1354,7 @@
       "Metals": 15.7,
       "Precious_Metals": 6.1,
       "Pauran_raw": 16.72,
-      "Pauran": 16.926666666666662
+      "Pauran": 16.926666666666666
     },
     {
       "Date": "1972-08",
@@ -1363,7 +1363,7 @@
       "Metals": 15.8,
       "Precious_Metals": 6.3,
       "Pauran_raw": 17.09,
-      "Pauran": 16.9
+      "Pauran": 16.900000000000002
     },
     {
       "Date": "1972-09",
@@ -1390,7 +1390,7 @@
       "Metals": 15.6,
       "Precious_Metals": 6.0,
       "Pauran_raw": 18.160000000000004,
-      "Pauran": 17.789999999999996
+      "Pauran": 17.790000000000003
     },
     {
       "Date": "1972-12",
@@ -1399,7 +1399,7 @@
       "Metals": 15.7,
       "Precious_Metals": 6.2,
       "Pauran_raw": 19.810000000000002,
-      "Pauran": 18.516666666666666
+      "Pauran": 18.51666666666667
     },
     {
       "Date": "1973-01",
@@ -1408,7 +1408,7 @@
       "Metals": 16.3,
       "Precious_Metals": 6.3,
       "Pauran_raw": 21.0,
-      "Pauran": 19.656666666666666
+      "Pauran": 19.65666666666667
     },
     {
       "Date": "1973-02",
@@ -1507,7 +1507,7 @@
       "Metals": 26.0,
       "Precious_Metals": 10.1,
       "Pauran_raw": 33.37,
-      "Pauran": 31.466666666666665
+      "Pauran": 31.46666666666667
     },
     {
       "Date": "1974-01",
@@ -1516,7 +1516,7 @@
       "Metals": 24.5,
       "Precious_Metals": 12.0,
       "Pauran_raw": 36.47,
-      "Pauran": 33.74666666666666
+      "Pauran": 33.74666666666667
     },
     {
       "Date": "1974-02",
@@ -1525,7 +1525,7 @@
       "Metals": 26.5,
       "Precious_Metals": 14.9,
       "Pauran_raw": 39.68,
-      "Pauran": 36.50666666666666
+      "Pauran": 36.50666666666667
     },
     {
       "Date": "1974-03",
@@ -1570,7 +1570,7 @@
       "Metals": 25.8,
       "Precious_Metals": 13.6,
       "Pauran_raw": 37.74,
-      "Pauran": 37.98666666666667
+      "Pauran": 37.986666666666665
     },
     {
       "Date": "1974-08",
@@ -1624,7 +1624,7 @@
       "Metals": 23.8,
       "Precious_Metals": 15.5,
       "Pauran_raw": 37.97,
-      "Pauran": 40.75
+      "Pauran": 40.74999999999999
     },
     {
       "Date": "1975-02",
@@ -1669,7 +1669,7 @@
       "Metals": 23.5,
       "Precious_Metals": 15.0,
       "Pauran_raw": 30.350000000000005,
-      "Pauran": 31.896666666666665
+      "Pauran": 31.896666666666672
     },
     {
       "Date": "1975-07",
@@ -1723,7 +1723,7 @@
       "Metals": 22.4,
       "Precious_Metals": 13.0,
       "Pauran_raw": 28.96,
-      "Pauran": 29.730000000000004
+      "Pauran": 29.73
     },
     {
       "Date": "1976-01",
@@ -1867,7 +1867,7 @@
       "Metals": 28.2,
       "Precious_Metals": 14.3,
       "Pauran_raw": 36.47,
-      "Pauran": 35.12
+      "Pauran": 35.120000000000005
     },
     {
       "Date": "1977-05",
@@ -2029,7 +2029,7 @@
       "Metals": 33.2,
       "Precious_Metals": 20.7,
       "Pauran_raw": 38.050000000000004,
-      "Pauran": 36.85333333333334
+      "Pauran": 36.85333333333333
     },
     {
       "Date": "1978-11",
@@ -2065,7 +2065,7 @@
       "Metals": 36.2,
       "Precious_Metals": 23.3,
       "Pauran_raw": 42.49,
-      "Pauran": 40.04666666666667
+      "Pauran": 40.046666666666674
     },
     {
       "Date": "1979-03",
@@ -2092,7 +2092,7 @@
       "Metals": 38.5,
       "Precious_Metals": 25.1,
       "Pauran_raw": 46.13999999999999,
-      "Pauran": 44.69333333333333
+      "Pauran": 44.693333333333335
     },
     {
       "Date": "1979-06",
@@ -2101,7 +2101,7 @@
       "Metals": 38.9,
       "Precious_Metals": 26.6,
       "Pauran_raw": 48.33,
-      "Pauran": 46.203333333333326
+      "Pauran": 46.20333333333334
     },
     {
       "Date": "1979-07",
@@ -2119,7 +2119,7 @@
       "Metals": 38.5,
       "Precious_Metals": 28.7,
       "Pauran_raw": 47.739999999999995,
-      "Pauran": 47.99333333333333
+      "Pauran": 47.99333333333334
     },
     {
       "Date": "1979-09",
@@ -2146,7 +2146,7 @@
       "Metals": 42.7,
       "Precious_Metals": 41.6,
       "Pauran_raw": 52.53,
-      "Pauran": 51.026666666666664
+      "Pauran": 51.02666666666667
     },
     {
       "Date": "1979-12",
@@ -2299,7 +2299,7 @@
       "Metals": 35.6,
       "Precious_Metals": 43.3,
       "Pauran_raw": 52.43,
-      "Pauran": 53.28666666666666
+      "Pauran": 53.28666666666667
     },
     {
       "Date": "1981-05",
@@ -2308,7 +2308,7 @@
       "Metals": 34.3,
       "Precious_Metals": 41.6,
       "Pauran_raw": 50.650000000000006,
-      "Pauran": 52.19
+      "Pauran": 52.190000000000005
     },
     {
       "Date": "1981-06",
@@ -2326,7 +2326,7 @@
       "Metals": 32.6,
       "Precious_Metals": 34.9,
       "Pauran_raw": 49.010000000000005,
-      "Pauran": 49.72
+      "Pauran": 49.720000000000006
     },
     {
       "Date": "1981-08",
@@ -2335,7 +2335,7 @@
       "Metals": 34.1,
       "Precious_Metals": 35.3,
       "Pauran_raw": 48.46000000000001,
-      "Pauran": 48.99
+      "Pauran": 48.99000000000001
     },
     {
       "Date": "1981-09",
@@ -2398,7 +2398,7 @@
       "Metals": 29.9,
       "Precious_Metals": 28.4,
       "Pauran_raw": 42.269999999999996,
-      "Pauran": 43.89000000000001
+      "Pauran": 43.88999999999999
     },
     {
       "Date": "1982-04",
@@ -2425,7 +2425,7 @@
       "Metals": 26.9,
       "Precious_Metals": 25.8,
       "Pauran_raw": 41.23,
-      "Pauran": 42.55666666666667
+      "Pauran": 42.556666666666665
     },
     {
       "Date": "1982-07",
@@ -2488,7 +2488,7 @@
       "Metals": 29.3,
       "Precious_Metals": 43.1,
       "Pauran_raw": 40.800000000000004,
-      "Pauran": 40.513333333333335
+      "Pauran": 40.51333333333334
     },
     {
       "Date": "1983-02",
@@ -2560,7 +2560,7 @@
       "Metals": 36.6,
       "Precious_Metals": 38.3,
       "Pauran_raw": 48.97,
-      "Pauran": 47.526666666666664
+      "Pauran": 47.52666666666667
     },
     {
       "Date": "1983-10",
@@ -2596,7 +2596,7 @@
       "Metals": 34.5,
       "Precious_Metals": 32.1,
       "Pauran_raw": 46.440000000000005,
-      "Pauran": 46.29666666666666
+      "Pauran": 46.296666666666674
     },
     {
       "Date": "1984-02",
@@ -2668,7 +2668,7 @@
       "Metals": 27.4,
       "Precious_Metals": 29.1,
       "Pauran_raw": 40.709999999999994,
-      "Pauran": 41.35999999999999
+      "Pauran": 41.36
     },
     {
       "Date": "1984-10",
@@ -2722,7 +2722,7 @@
       "Metals": 29.1,
       "Precious_Metals": 26.1,
       "Pauran_raw": 39.92,
-      "Pauran": 39.36
+      "Pauran": 39.36000000000001
     },
     {
       "Date": "1985-04",
@@ -2731,7 +2731,7 @@
       "Metals": 30.0,
       "Precious_Metals": 27.4,
       "Pauran_raw": 40.36000000000001,
-      "Pauran": 39.866666666666674
+      "Pauran": 39.86666666666667
     },
     {
       "Date": "1985-05",
@@ -2848,7 +2848,7 @@
       "Metals": 28.6,
       "Precious_Metals": 27.4,
       "Pauran_raw": 33.14,
-      "Pauran": 33.480000000000004
+      "Pauran": 33.48000000000001
     },
     {
       "Date": "1986-06",
@@ -2893,7 +2893,7 @@
       "Metals": 28.3,
       "Precious_Metals": 33.4,
       "Pauran_raw": 32.21000000000001,
-      "Pauran": 31.88
+      "Pauran": 31.880000000000006
     },
     {
       "Date": "1986-11",
@@ -2938,7 +2938,7 @@
       "Metals": 31.4,
       "Precious_Metals": 32.4,
       "Pauran_raw": 34.78,
-      "Pauran": 34.18333333333334
+      "Pauran": 34.18333333333333
     },
     {
       "Date": "1987-04",
@@ -2983,7 +2983,7 @@
       "Metals": 39.2,
       "Precious_Metals": 37.9,
       "Pauran_raw": 37.93,
-      "Pauran": 37.57666666666667
+      "Pauran": 37.57666666666666
     },
     {
       "Date": "1987-09",
@@ -3064,7 +3064,7 @@
       "Metals": 62.1,
       "Precious_Metals": 35.9,
       "Pauran_raw": 48.46000000000001,
-      "Pauran": 46.543333333333344
+      "Pauran": 46.54333333333333
     },
     {
       "Date": "1988-06",
@@ -3082,7 +3082,7 @@
       "Metals": 55.1,
       "Precious_Metals": 35.5,
       "Pauran_raw": 49.879999999999995,
-      "Pauran": 50.83666666666667
+      "Pauran": 50.836666666666666
     },
     {
       "Date": "1988-08",
@@ -3091,7 +3091,7 @@
       "Metals": 56.5,
       "Precious_Metals": 34.8,
       "Pauran_raw": 48.85,
-      "Pauran": 50.96666666666667
+      "Pauran": 50.96666666666666
     },
     {
       "Date": "1988-09",
@@ -3172,7 +3172,7 @@
       "Metals": 54.9,
       "Precious_Metals": 29.7,
       "Pauran_raw": 48.96,
-      "Pauran": 49.45000000000001
+      "Pauran": 49.449999999999996
     },
     {
       "Date": "1989-06",
@@ -3208,7 +3208,7 @@
       "Metals": 48.1,
       "Precious_Metals": 28.8,
       "Pauran_raw": 44.870000000000005,
-      "Pauran": 45.12666666666667
+      "Pauran": 45.126666666666665
     },
     {
       "Date": "1989-10",
@@ -3397,7 +3397,7 @@
       "Metals": 37.6,
       "Precious_Metals": 28.2,
       "Pauran_raw": 40.32,
-      "Pauran": 41.01333333333334
+      "Pauran": 41.013333333333335
     },
     {
       "Date": "1991-07",
@@ -3523,7 +3523,7 @@
       "Metals": 39.7,
       "Precious_Metals": 26.1,
       "Pauran_raw": 41.44,
-      "Pauran": 41.51333333333333
+      "Pauran": 41.513333333333335
     },
     {
       "Date": "1992-09",
@@ -3559,7 +3559,7 @@
       "Metals": 35.4,
       "Precious_Metals": 25.5,
       "Pauran_raw": 39.05,
-      "Pauran": 39.25333333333333
+      "Pauran": 39.25333333333334
     },
     {
       "Date": "1993-01",
@@ -3586,7 +3586,7 @@
       "Metals": 33.9,
       "Precious_Metals": 25.1,
       "Pauran_raw": 39.5,
-      "Pauran": 39.38999999999999
+      "Pauran": 39.39
     },
     {
       "Date": "1993-04",
@@ -3640,7 +3640,7 @@
       "Metals": 31.0,
       "Precious_Metals": 27.3,
       "Pauran_raw": 38.03,
-      "Pauran": 38.68666666666667
+      "Pauran": 38.68666666666666
     },
     {
       "Date": "1993-10",
@@ -3676,7 +3676,7 @@
       "Metals": 31.9,
       "Precious_Metals": 30.2,
       "Pauran_raw": 40.77,
-      "Pauran": 39.726666666666674
+      "Pauran": 39.72666666666667
     },
     {
       "Date": "1994-02",
@@ -3739,7 +3739,7 @@
       "Metals": 38.5,
       "Precious_Metals": 29.9,
       "Pauran_raw": 42.00000000000001,
-      "Pauran": 41.81000000000001
+      "Pauran": 41.81
     },
     {
       "Date": "1994-09",
@@ -3748,7 +3748,7 @@
       "Metals": 40.8,
       "Precious_Metals": 30.9,
       "Pauran_raw": 43.31,
-      "Pauran": 42.40666666666667
+      "Pauran": 42.406666666666666
     },
     {
       "Date": "1994-10",
@@ -3793,7 +3793,7 @@
       "Metals": 48.0,
       "Precious_Metals": 29.2,
       "Pauran_raw": 46.52,
-      "Pauran": 46.57
+      "Pauran": 46.56999999999999
     },
     {
       "Date": "1995-03",
@@ -3802,7 +3802,7 @@
       "Metals": 46.5,
       "Precious_Metals": 29.5,
       "Pauran_raw": 45.84,
-      "Pauran": 46.406666666666666
+      "Pauran": 46.40666666666667
     },
     {
       "Date": "1995-04",
@@ -3838,7 +3838,7 @@
       "Metals": 48.5,
       "Precious_Metals": 30.3,
       "Pauran_raw": 48.160000000000004,
-      "Pauran": 46.75666666666667
+      "Pauran": 46.75666666666666
     },
     {
       "Date": "1995-08",
@@ -3991,7 +3991,7 @@
       "Metals": 39.4,
       "Precious_Metals": 28.7,
       "Pauran_raw": 46.75,
-      "Pauran": 46.06666666666666
+      "Pauran": 46.06666666666667
     },
     {
       "Date": "1997-01",
@@ -4036,7 +4036,7 @@
       "Metals": 43.0,
       "Precious_Metals": 27.1,
       "Pauran_raw": 46.410000000000004,
-      "Pauran": 46.98666666666667
+      "Pauran": 46.98666666666666
     },
     {
       "Date": "1997-06",
@@ -4063,7 +4063,7 @@
       "Metals": 43.1,
       "Precious_Metals": 25.7,
       "Pauran_raw": 44.800000000000004,
-      "Pauran": 44.73333333333333
+      "Pauran": 44.73333333333334
     },
     {
       "Date": "1997-09",
@@ -4072,7 +4072,7 @@
       "Metals": 41.0,
       "Precious_Metals": 25.8,
       "Pauran_raw": 44.339999999999996,
-      "Pauran": 44.51666666666666
+      "Pauran": 44.51666666666667
     },
     {
       "Date": "1997-10",
@@ -4126,7 +4126,7 @@
       "Metals": 35.6,
       "Precious_Metals": 25.5,
       "Pauran_raw": 40.849999999999994,
-      "Pauran": 41.300000000000004
+      "Pauran": 41.3
     },
     {
       "Date": "1998-04",
@@ -4153,7 +4153,7 @@
       "Metals": 33.1,
       "Precious_Metals": 24.2,
       "Pauran_raw": 39.03,
-      "Pauran": 40.46333333333334
+      "Pauran": 40.46333333333333
     },
     {
       "Date": "1998-07",
@@ -4261,7 +4261,7 @@
       "Metals": 31.7,
       "Precious_Metals": 22.0,
       "Pauran_raw": 34.790000000000006,
-      "Pauran": 35.296666666666674
+      "Pauran": 35.29666666666667
     },
     {
       "Date": "1999-07",
@@ -4270,7 +4270,7 @@
       "Metals": 34.2,
       "Precious_Metals": 21.8,
       "Pauran_raw": 35.38,
-      "Pauran": 35.2
+      "Pauran": 35.20000000000001
     },
     {
       "Date": "1999-08",
@@ -4342,7 +4342,7 @@
       "Metals": 38.8,
       "Precious_Metals": 23.9,
       "Pauran_raw": 40.17,
-      "Pauran": 40.36
+      "Pauran": 40.36000000000001
     },
     {
       "Date": "2000-04",
@@ -4423,7 +4423,7 @@
       "Metals": 38.0,
       "Precious_Metals": 22.8,
       "Pauran_raw": 41.620000000000005,
-      "Pauran": 41.190000000000005
+      "Pauran": 41.19
     },
     {
       "Date": "2001-01",
@@ -4468,7 +4468,7 @@
       "Metals": 36.6,
       "Precious_Metals": 22.7,
       "Pauran_raw": 40.35,
-      "Pauran": 39.806666666666665
+      "Pauran": 39.80666666666667
     },
     {
       "Date": "2001-06",
@@ -4522,7 +4522,7 @@
       "Metals": 31.6,
       "Precious_Metals": 22.3,
       "Pauran_raw": 36.41,
-      "Pauran": 36.89666666666667
+      "Pauran": 36.89666666666666
     },
     {
       "Date": "2001-12",
@@ -4549,7 +4549,7 @@
       "Metals": 33.0,
       "Precious_Metals": 23.9,
       "Pauran_raw": 37.07,
-      "Pauran": 36.87666666666667
+      "Pauran": 36.876666666666665
     },
     {
       "Date": "2002-03",
@@ -4558,7 +4558,7 @@
       "Metals": 34.0,
       "Precious_Metals": 24.0,
       "Pauran_raw": 38.6,
-      "Pauran": 37.56666666666666
+      "Pauran": 37.56666666666667
     },
     {
       "Date": "2002-04",
@@ -4567,7 +4567,7 @@
       "Metals": 33.6,
       "Precious_Metals": 24.6,
       "Pauran_raw": 38.88,
-      "Pauran": 38.18333333333333
+      "Pauran": 38.18333333333334
     },
     {
       "Date": "2002-05",
@@ -4585,7 +4585,7 @@
       "Metals": 33.7,
       "Precious_Metals": 26.1,
       "Pauran_raw": 39.760000000000005,
-      "Pauran": 39.28333333333334
+      "Pauran": 39.28333333333333
     },
     {
       "Date": "2002-07",
@@ -4603,7 +4603,7 @@
       "Metals": 31.8,
       "Precious_Metals": 25.1,
       "Pauran_raw": 40.41,
-      "Pauran": 40.199999999999996
+      "Pauran": 40.2
     },
     {
       "Date": "2002-09",
@@ -4612,7 +4612,7 @@
       "Metals": 31.9,
       "Precious_Metals": 25.7,
       "Pauran_raw": 41.720000000000006,
-      "Pauran": 40.85333333333334
+      "Pauran": 40.85333333333333
     },
     {
       "Date": "2002-10",
@@ -4693,7 +4693,7 @@
       "Metals": 35.7,
       "Precious_Metals": 28.2,
       "Pauran_raw": 43.21,
-      "Pauran": 42.623333333333335
+      "Pauran": 42.62333333333334
     },
     {
       "Date": "2003-07",
@@ -4729,7 +4729,7 @@
       "Metals": 38.8,
       "Precious_Metals": 30.3,
       "Pauran_raw": 46.77,
-      "Pauran": 44.863333333333344
+      "Pauran": 44.86333333333334
     },
     {
       "Date": "2003-11",
@@ -4738,7 +4738,7 @@
       "Metals": 40.4,
       "Precious_Metals": 31.2,
       "Pauran_raw": 48.16,
-      "Pauran": 46.29666666666666
+      "Pauran": 46.296666666666674
     },
     {
       "Date": "2003-12",
@@ -4747,7 +4747,7 @@
       "Metals": 42.7,
       "Precious_Metals": 32.8,
       "Pauran_raw": 49.61000000000001,
-      "Pauran": 48.18
+      "Pauran": 48.18000000000001
     },
     {
       "Date": "2004-01",
@@ -4783,7 +4783,7 @@
       "Metals": 49.4,
       "Precious_Metals": 34.1,
       "Pauran_raw": 55.43000000000001,
-      "Pauran": 54.79000000000001
+      "Pauran": 54.79
     },
     {
       "Date": "2004-05",
@@ -4837,7 +4837,7 @@
       "Metals": 51.6,
       "Precious_Metals": 35.1,
       "Pauran_raw": 56.23,
-      "Pauran": 54.78333333333333
+      "Pauran": 54.78333333333334
     },
     {
       "Date": "2004-11",
@@ -4891,7 +4891,7 @@
       "Metals": 59.1,
       "Precious_Metals": 35.7,
       "Pauran_raw": 60.68,
-      "Pauran": 60.27666666666667
+      "Pauran": 60.276666666666664
     },
     {
       "Date": "2005-05",
@@ -4900,7 +4900,7 @@
       "Metals": 56.6,
       "Precious_Metals": 35.2,
       "Pauran_raw": 58.78000000000001,
-      "Pauran": 60.49
+      "Pauran": 60.49000000000001
     },
     {
       "Date": "2005-06",
@@ -4918,7 +4918,7 @@
       "Metals": 57.8,
       "Precious_Metals": 35.3,
       "Pauran_raw": 61.07000000000001,
-      "Pauran": 60.09000000000001
+      "Pauran": 60.09
     },
     {
       "Date": "2005-08",
@@ -4945,7 +4945,7 @@
       "Metals": 61.7,
       "Precious_Metals": 38.9,
       "Pauran_raw": 64.84,
-      "Pauran": 64.25333333333333
+      "Pauran": 64.25333333333334
     },
     {
       "Date": "2005-11",
@@ -4990,7 +4990,7 @@
       "Metals": 76.3,
       "Precious_Metals": 47.3,
       "Pauran_raw": 70.52000000000001,
-      "Pauran": 70.1
+      "Pauran": 70.10000000000001
     },
     {
       "Date": "2006-04",
@@ -5008,7 +5008,7 @@
       "Metals": 101.3,
       "Precious_Metals": 58.0,
       "Pauran_raw": 81.45,
-      "Pauran": 76.06
+      "Pauran": 76.06000000000002
     },
     {
       "Date": "2006-06",
@@ -5017,7 +5017,7 @@
       "Metals": 91.5,
       "Precious_Metals": 50.4,
       "Pauran_raw": 76.51,
-      "Pauran": 78.05666666666666
+      "Pauran": 78.05666666666667
     },
     {
       "Date": "2006-07",
@@ -5044,7 +5044,7 @@
       "Metals": 97.8,
       "Precious_Metals": 51.4,
       "Pauran_raw": 77.10000000000001,
-      "Pauran": 79.17999999999999
+      "Pauran": 79.18
     },
     {
       "Date": "2006-10",
@@ -5062,7 +5062,7 @@
       "Metals": 101.1,
       "Precious_Metals": 54.4,
       "Pauran_raw": 80.65,
-      "Pauran": 78.80333333333333
+      "Pauran": 78.80333333333334
     },
     {
       "Date": "2006-12",
@@ -5071,7 +5071,7 @@
       "Metals": 101.8,
       "Precious_Metals": 54.8,
       "Pauran_raw": 81.62000000000002,
-      "Pauran": 80.31
+      "Pauran": 80.31000000000002
     },
     {
       "Date": "2007-01",
@@ -5134,7 +5134,7 @@
       "Metals": 111.1,
       "Precious_Metals": 57.0,
       "Pauran_raw": 91.99000000000001,
-      "Pauran": 90.46999999999998
+      "Pauran": 90.47000000000001
     },
     {
       "Date": "2007-08",
@@ -5152,7 +5152,7 @@
       "Metals": 108.2,
       "Precious_Metals": 60.0,
       "Pauran_raw": 93.84,
-      "Pauran": 91.75999999999999
+      "Pauran": 91.76
     },
     {
       "Date": "2007-10",
@@ -5161,7 +5161,7 @@
       "Metals": 114.4,
       "Precious_Metals": 63.6,
       "Pauran_raw": 98.94,
-      "Pauran": 94.07666666666665
+      "Pauran": 94.07666666666667
     },
     {
       "Date": "2007-11",
@@ -5179,7 +5179,7 @@
       "Metals": 105.3,
       "Precious_Metals": 67.5,
       "Pauran_raw": 101.52000000000001,
-      "Pauran": 100.92999999999999
+      "Pauran": 100.93
     },
     {
       "Date": "2008-01",
@@ -5206,7 +5206,7 @@
       "Metals": 126.3,
       "Precious_Metals": 83.8,
       "Pauran_raw": 122.63,
-      "Pauran": 114.56666666666666
+      "Pauran": 114.56666666666668
     },
     {
       "Date": "2008-04",
@@ -5224,7 +5224,7 @@
       "Metals": 121.3,
       "Precious_Metals": 76.7,
       "Pauran_raw": 126.94000000000001,
-      "Pauran": 124.90333333333332
+      "Pauran": 124.90333333333335
     },
     {
       "Date": "2008-06",
@@ -5242,7 +5242,7 @@
       "Metals": 118.9,
       "Precious_Metals": 80.5,
       "Pauran_raw": 129.66,
-      "Pauran": 128.89333333333332
+      "Pauran": 128.89333333333335
     },
     {
       "Date": "2008-08",
@@ -5269,7 +5269,7 @@
       "Metals": 72.3,
       "Precious_Metals": 62.9,
       "Pauran_raw": 84.56000000000002,
-      "Pauran": 102.08666666666666
+      "Pauran": 102.08666666666669
     },
     {
       "Date": "2008-11",
@@ -5296,7 +5296,7 @@
       "Metals": 51.7,
       "Precious_Metals": 67.1,
       "Pauran_raw": 70.91999999999999,
-      "Pauran": 70.53333333333332
+      "Pauran": 70.53333333333333
     },
     {
       "Date": "2009-02",
@@ -5305,7 +5305,7 @@
       "Metals": 51.0,
       "Precious_Metals": 74.6,
       "Pauran_raw": 70.2,
-      "Pauran": 69.45999999999998
+      "Pauran": 69.46
     },
     {
       "Date": "2009-03",
@@ -5314,7 +5314,7 @@
       "Metals": 51.8,
       "Precious_Metals": 73.2,
       "Pauran_raw": 70.6,
-      "Pauran": 70.57333333333332
+      "Pauran": 70.57333333333334
     },
     {
       "Date": "2009-04",
@@ -5323,7 +5323,7 @@
       "Metals": 56.7,
       "Precious_Metals": 70.6,
       "Pauran_raw": 73.61000000000001,
-      "Pauran": 71.46999999999998
+      "Pauran": 71.47000000000001
     },
     {
       "Date": "2009-05",
@@ -5332,7 +5332,7 @@
       "Metals": 59.4,
       "Precious_Metals": 74.4,
       "Pauran_raw": 78.74000000000001,
-      "Pauran": 74.31666666666666
+      "Pauran": 74.31666666666668
     },
     {
       "Date": "2009-06",
@@ -5341,7 +5341,7 @@
       "Metals": 65.6,
       "Precious_Metals": 76.3,
       "Pauran_raw": 83.22999999999999,
-      "Pauran": 78.52666666666666
+      "Pauran": 78.52666666666667
     },
     {
       "Date": "2009-07",
@@ -5359,7 +5359,7 @@
       "Metals": 81.6,
       "Precious_Metals": 76.3,
       "Pauran_raw": 88.07,
-      "Pauran": 84.22666666666665
+      "Pauran": 84.22666666666666
     },
     {
       "Date": "2009-09",
@@ -5404,7 +5404,7 @@
       "Metals": 96.6,
       "Precious_Metals": 90.9,
       "Pauran_raw": 97.17000000000002,
-      "Pauran": 94.57
+      "Pauran": 94.57000000000001
     },
     {
       "Date": "2010-02",
@@ -5413,7 +5413,7 @@
       "Metals": 91.1,
       "Precious_Metals": 87.6,
       "Pauran_raw": 93.37,
-      "Pauran": 94.94333333333333
+      "Pauran": 94.94333333333334
     },
     {
       "Date": "2010-03",
@@ -5422,7 +5422,7 @@
       "Metals": 99.4,
       "Precious_Metals": 90.0,
       "Pauran_raw": 95.78,
-      "Pauran": 95.44
+      "Pauran": 95.44000000000001
     },
     {
       "Date": "2010-04",
@@ -5431,7 +5431,7 @@
       "Metals": 108.1,
       "Precious_Metals": 93.4,
       "Pauran_raw": 99.43,
-      "Pauran": 96.19333333333333
+      "Pauran": 96.19333333333334
     },
     {
       "Date": "2010-05",
@@ -5449,7 +5449,7 @@
       "Metals": 89.1,
       "Precious_Metals": 98.8,
       "Pauran_raw": 91.26999999999998,
-      "Pauran": 94.83999999999997
+      "Pauran": 94.83999999999999
     },
     {
       "Date": "2010-07",
@@ -5476,7 +5476,7 @@
       "Metals": 100.6,
       "Precious_Metals": 103.3,
       "Pauran_raw": 101.83,
-      "Pauran": 97.57666666666665
+      "Pauran": 97.57666666666667
     },
     {
       "Date": "2010-10",
@@ -5485,7 +5485,7 @@
       "Metals": 108.3,
       "Precious_Metals": 110.7,
       "Pauran_raw": 108.16,
-      "Pauran": 102.68333333333332
+      "Pauran": 102.68333333333334
     },
     {
       "Date": "2010-11",
@@ -5521,7 +5521,7 @@
       "Metals": 125.8,
       "Precious_Metals": 120.0,
       "Pauran_raw": 126.94000000000001,
-      "Pauran": 122.05
+      "Pauran": 122.05000000000001
     },
     {
       "Date": "2011-03",
@@ -5539,7 +5539,7 @@
       "Metals": 124.3,
       "Precious_Metals": 137.8,
       "Pauran_raw": 130.77,
-      "Pauran": 128.00666666666666
+      "Pauran": 128.0066666666667
     },
     {
       "Date": "2011-05",
@@ -5548,7 +5548,7 @@
       "Metals": 118.5,
       "Precious_Metals": 134.8,
       "Pauran_raw": 126.17,
-      "Pauran": 127.74999999999999
+      "Pauran": 127.75
     },
     {
       "Date": "2011-06",
@@ -5665,7 +5665,7 @@
       "Metals": 91.6,
       "Precious_Metals": 130.8,
       "Pauran_raw": 111.72000000000001,
-      "Pauran": 116.75666666666667
+      "Pauran": 116.75666666666666
     },
     {
       "Date": "2012-07",
@@ -5683,7 +5683,7 @@
       "Metals": 87.7,
       "Precious_Metals": 133.6,
       "Pauran_raw": 119.71000000000001,
-      "Pauran": 116.51333333333336
+      "Pauran": 116.51333333333334
     },
     {
       "Date": "2012-09",
@@ -5737,7 +5737,7 @@
       "Metals": 101.3,
       "Precious_Metals": 135.3,
       "Pauran_raw": 120.2,
-      "Pauran": 119.55333333333333
+      "Pauran": 119.55333333333334
     },
     {
       "Date": "2013-03",
@@ -5800,7 +5800,7 @@
       "Metals": 88.2,
       "Precious_Metals": 109.8,
       "Pauran_raw": 108.12000000000002,
-      "Pauran": 108.14000000000003
+      "Pauran": 108.14
     },
     {
       "Date": "2013-10",
@@ -5890,7 +5890,7 @@
       "Metals": 88.2,
       "Precious_Metals": 105.9,
       "Pauran_raw": 104.91,
-      "Pauran": 106.00666666666666
+      "Pauran": 106.00666666666667
     },
     {
       "Date": "2014-08",
@@ -5917,7 +5917,7 @@
       "Metals": 82.6,
       "Precious_Metals": 96.3,
       "Pauran_raw": 95.57,
-      "Pauran": 99.11333333333333
+      "Pauran": 99.11333333333334
     },
     {
       "Date": "2014-11",
@@ -5926,7 +5926,7 @@
       "Metals": 82.9,
       "Precious_Metals": 92.1,
       "Pauran_raw": 94.02,
-      "Pauran": 96.19333333333334
+      "Pauran": 96.19333333333333
     },
     {
       "Date": "2014-12",
@@ -5944,7 +5944,7 @@
       "Metals": 73.9,
       "Precious_Metals": 98.2,
       "Pauran_raw": 83.57,
-      "Pauran": 88.82333333333334
+      "Pauran": 88.82333333333332
     },
     {
       "Date": "2015-02",
@@ -5962,7 +5962,7 @@
       "Metals": 71.8,
       "Precious_Metals": 92.4,
       "Pauran_raw": 81.96,
-      "Pauran": 83.11666666666667
+      "Pauran": 83.11666666666666
     },
     {
       "Date": "2015-04",
@@ -5971,7 +5971,7 @@
       "Metals": 72.1,
       "Precious_Metals": 93.9,
       "Pauran_raw": 82.3,
-      "Pauran": 82.69333333333334
+      "Pauran": 82.69333333333333
     },
     {
       "Date": "2015-05",
@@ -6007,7 +6007,7 @@
       "Metals": 62.7,
       "Precious_Metals": 87.0,
       "Pauran_raw": 73.45,
-      "Pauran": 77.71333333333334
+      "Pauran": 77.71333333333335
     },
     {
       "Date": "2015-09",
@@ -6016,7 +6016,7 @@
       "Metals": 63.4,
       "Precious_Metals": 87.3,
       "Pauran_raw": 72.97000000000001,
-      "Pauran": 74.96000000000002
+      "Pauran": 74.96000000000001
     },
     {
       "Date": "2015-10",
@@ -6025,7 +6025,7 @@
       "Metals": 62.2,
       "Precious_Metals": 90.5,
       "Pauran_raw": 73.49,
-      "Pauran": 73.30333333333333
+      "Pauran": 73.30333333333334
     },
     {
       "Date": "2015-11",
@@ -6043,7 +6043,7 @@
       "Metals": 56.3,
       "Precious_Metals": 83.4,
       "Pauran_raw": 68.09,
-      "Pauran": 70.56666666666668
+      "Pauran": 70.56666666666666
     },
     {
       "Date": "2016-01",
@@ -6061,7 +6061,7 @@
       "Metals": 57.7,
       "Precious_Metals": 92.3,
       "Pauran_raw": 68.62,
-      "Pauran": 67.72000000000001
+      "Pauran": 67.72
     },
     {
       "Date": "2016-03",
@@ -6106,7 +6106,7 @@
       "Metals": 63.5,
       "Precious_Metals": 105.9,
       "Pauran_raw": 78.42,
-      "Pauran": 77.85000000000001
+      "Pauran": 77.85
     },
     {
       "Date": "2016-08",
@@ -6115,7 +6115,7 @@
       "Metals": 63.8,
       "Precious_Metals": 105.8,
       "Pauran_raw": 78.0,
-      "Pauran": 78.39999999999999
+      "Pauran": 78.4
     },
     {
       "Date": "2016-09",
@@ -6187,7 +6187,7 @@
       "Metals": 74.0,
       "Precious_Metals": 99.4,
       "Pauran_raw": 81.38000000000001,
-      "Pauran": 82.46
+      "Pauran": 82.46000000000001
     },
     {
       "Date": "2017-05",
@@ -6232,7 +6232,7 @@
       "Metals": 82.7,
       "Precious_Metals": 101.8,
       "Pauran_raw": 84.81,
-      "Pauran": 83.11666666666667
+      "Pauran": 83.11666666666666
     },
     {
       "Date": "2017-10",
@@ -6241,7 +6241,7 @@
       "Metals": 83.4,
       "Precious_Metals": 99.1,
       "Pauran_raw": 85.02999999999999,
-      "Pauran": 84.31333333333333
+      "Pauran": 84.31333333333332
     },
     {
       "Date": "2017-11",
@@ -6250,7 +6250,7 @@
       "Metals": 83.5,
       "Precious_Metals": 99.3,
       "Pauran_raw": 86.46000000000001,
-      "Pauran": 85.43333333333332
+      "Pauran": 85.43333333333334
     },
     {
       "Date": "2017-12",
@@ -6268,7 +6268,7 @@
       "Metals": 88.6,
       "Precious_Metals": 102.7,
       "Pauran_raw": 90.57,
-      "Pauran": 87.81
+      "Pauran": 87.80999999999999
     },
     {
       "Date": "2018-02",
@@ -6322,7 +6322,7 @@
       "Metals": 79.8,
       "Precious_Metals": 95.1,
       "Pauran_raw": 88.05,
-      "Pauran": 91.27000000000002
+      "Pauran": 91.27
     },
     {
       "Date": "2018-08",
@@ -6475,7 +6475,7 @@
       "Metals": 77.5,
       "Precious_Metals": 111.9,
       "Pauran_raw": 87.14,
-      "Pauran": 85.25666666666666
+      "Pauran": 85.25666666666667
     },
     {
       "Date": "2020-01",
@@ -6637,7 +6637,7 @@
       "Metals": 124.3,
       "Precious_Metals": 144.2,
       "Pauran_raw": 119.85000000000001,
-      "Pauran": 117.65999999999998
+      "Pauran": 117.66000000000001
     },
     {
       "Date": "2021-07",
@@ -6646,7 +6646,7 @@
       "Metals": 124.5,
       "Precious_Metals": 141.2,
       "Pauran_raw": 120.05000000000001,
-      "Pauran": 120.17333333333333
+      "Pauran": 120.17333333333335
     },
     {
       "Date": "2021-08",
@@ -6709,7 +6709,7 @@
       "Metals": 131.2,
       "Precious_Metals": 142.2,
       "Pauran_raw": 134.88,
-      "Pauran": 127.47333333333334
+      "Pauran": 127.47333333333331
     },
     {
       "Date": "2022-03",
@@ -6745,7 +6745,7 @@
       "Metals": 115.7,
       "Precious_Metals": 138.9,
       "Pauran_raw": 141.46000000000004,
-      "Pauran": 144.73333333333335
+      "Pauran": 144.73333333333338
     },
     {
       "Date": "2022-07",
@@ -6763,7 +6763,7 @@
       "Metals": 103.8,
       "Precious_Metals": 132.5,
       "Pauran_raw": 131.55,
-      "Pauran": 134.4966666666667
+      "Pauran": 134.49666666666667
     },
     {
       "Date": "2022-09",
@@ -6799,7 +6799,7 @@
       "Metals": 107.6,
       "Precious_Metals": 138.1,
       "Pauran_raw": 124.07,
-      "Pauran": 123.85333333333331
+      "Pauran": 123.85333333333334
     },
     {
       "Date": "2023-01",
@@ -6943,7 +6943,7 @@
       "Metals": 110.5,
       "Precious_Metals": 175.8,
       "Pauran_raw": 119.29,
-      "Pauran": 115.40333333333335
+      "Pauran": 115.40333333333332
     },
     {
       "Date": "2024-05",
@@ -6997,7 +6997,7 @@
       "Metals": 110.6,
       "Precious_Metals": 203.4,
       "Pauran_raw": 119.58000000000001,
-      "Pauran": 116.71
+      "Pauran": 116.71000000000002
     },
     {
       "Date": "2024-11",
@@ -7024,7 +7024,7 @@
       "Metals": 106.0,
       "Precious_Metals": 202.6,
       "Pauran_raw": 118.52000000000001,
-      "Pauran": 117.81
+      "Pauran": 117.81000000000002
     },
     {
       "Date": "2025-02",
@@ -7060,7 +7060,7 @@
       "Metals": 106.8,
       "Precious_Metals": 243.0,
       "Pauran_raw": 116.46,
-      "Pauran": 117.40333333333335
+      "Pauran": 117.40333333333332
     },
     {
       "Date": "2025-06",
@@ -7096,7 +7096,7 @@
       "Metals": 113.1,
       "Precious_Metals": 276.1,
       "Pauran_raw": 121.94000000000001,
-      "Pauran": 120.04
+      "Pauran": 120.04000000000002
     },
     {
       "Date": "2025-10",
@@ -7128,65 +7128,92 @@
     {
       "Date": "2026-01",
       "Energy": 92.8,
-      "Food": 111.0,
+      "Food": 111.1,
       "Metals": 138.0,
       "Precious_Metals": 393.3,
-      "Pauran_raw": 143.69000000000003,
-      "Pauran": 134.3066666666667
+      "Pauran_raw": 143.73000000000002,
+      "Pauran": 134.32000000000002
     },
     {
       "Date": "2026-02",
       "Energy": 92.4,
-      "Food": 113.5,
+      "Food": 113.8,
       "Metals": 135.7,
       "Precious_Metals": 400.2,
-      "Pauran_raw": 144.61,
-      "Pauran": 140.0466666666667
+      "Pauran_raw": 144.73,
+      "Pauran": 140.10000000000002
     },
     {
       "Date": "2026-03",
       "Energy": 130.6,
-      "Food": 116.7,
+      "Food": 117.5,
       "Metals": 137.6,
       "Precious_Metals": 385.7,
-      "Pauran_raw": 152.65,
-      "Pauran": 146.98333333333335
+      "Pauran_raw": 152.97,
+      "Pauran": 147.14333333333335
     },
     {
       "Date": "2026-04",
       "Energy": 146.7,
-      "Food": 118.5,
+      "Food": 119.0,
       "Metals": 143.6,
       "Precious_Metals": 375.3,
-      "Pauran_raw": 157.35000000000002,
-      "Pauran": 151.53666666666666
+      "Pauran_raw": 157.55,
+      "Pauran": 151.75
     },
     {
       "Date": "2026-05",
       "Energy": 133.7,
-      "Food": 120.7,
+      "Food": 121.1,
       "Metals": 148.8,
       "Precious_Metals": 368.7,
-      "Pauran_raw": 156.53,
-      "Pauran": 155.51
+      "Pauran_raw": 156.69,
+      "Pauran": 155.73666666666668
     },
     {
       "Date": "2026-06",
       "Energy": 109.9,
-      "Food": 117.2,
+      "Food": 117.7,
       "Metals": 144.6,
       "Precious_Metals": 334.7,
-      "Pauran_raw": 145.71,
-      "Pauran": 153.1966666666667
+      "Pauran_raw": 145.91,
+      "Pauran": 153.38333333333335
     },
     {
       "Date": "2026-07",
-      "Energy": 108.7,
-      "Food": 116.8,
+      "Energy": 108.8,
+      "Food": 118.0,
       "Metals": 140.5,
       "Precious_Metals": 317.2,
-      "Pauran_raw": 142.33,
-      "Pauran": 148.19000000000003
+      "Pauran_raw": 142.83,
+      "Pauran": 148.47666666666666
+    },
+    {
+      "Date": "2026-08",
+      "Energy": 118.5,
+      "Food": 119.6,
+      "Metals": 146.2,
+      "Precious_Metals": 345.2,
+      "Pauran_raw": 149.92000000000002,
+      "Pauran": 146.22
+    },
+    {
+      "Date": "2026-09",
+      "Energy": 149.0,
+      "Food": 124.1,
+      "Metals": 147.5,
+      "Precious_Metals": 338.6,
+      "Pauran_raw": 157.55,
+      "Pauran": 150.10000000000002
+    },
+    {
+      "Date": "2026-10",
+      "Energy": 159.6,
+      "Food": 121.9,
+      "Metals": 143.1,
+      "Precious_Metals": 317.6,
+      "Pauran_raw": 155.37,
+      "Pauran": 154.28
     }
   ]
 }
