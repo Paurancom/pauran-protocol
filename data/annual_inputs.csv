@@ -1,0 +1,28 @@
+# Pauran TR yillik girdi verisi (yil sonu kapanislari). Kaynaklar dosya sonunda.
+year,bist100_close,usdtry_close,gold_usd_close,silver_usd_return_pct,tufe_pct,deposit_rate_pct
+2006,391.17,1.4090,636,,9.65,18
+2007,555.38,1.1708,833,14.2,8.39,18
+2008,268.64,1.5254,879,-23.8,10.06,19
+2009,528.25,1.4909,1097,47.7,6.53,11
+2010,660.04,1.5413,1421,82.5,6.40,8
+2011,512.67,1.8935,1565,-10.7,10.45,9.5
+2012,782.08,1.7819,1676,9.0,6.16,9
+2013,678.02,2.1362,1203,-36.3,7.40,8
+2014,857.21,2.3209,1183,-19.5,8.17,9.5
+2015,717.27,2.9102,1062,-12.4,8.81,10.5
+2016,781.39,3.5223,1152,14.6,8.53,10
+2017,1153.31,3.7753,1302,5.8,11.92,12
+2018,912.70,5.2657,1282,-9.2,20.30,20
+2019,1144.25,5.9456,1518,14.9,11.84,18
+2020,1476.72,7.3471,1896,47.3,14.60,10
+2021,1857.65,12.9892,1829,-12.5,36.08,19
+2022,5509.16,18.7151,1824,2.4,64.27,18
+2023,7470.18,29.5348,2069,-1.1,64.77,30
+2024,9830.56,35.3614,2605,20.9,44.38,48
+# KAYNAKLAR
+# bist100_close: Wikipedia "BIST 100" yillik kapanis tablosu (yuzde degisimler resmi verilerle uyumlu; 2022 196.57%).
+# usdtry_close: FRED CCUSSP01TRA650N (spot, donem sonu; TRY basina USD -> tersi alindi) 2006-2022; 2023-2024 Bank of England 16:00 kapanisi.
+# gold_usd_close: meltvalue.com "gold price by year" yil sonu kapanislari.
+# silver_usd_return_pct: SLV ETF yillik getirisi (gumus fiyati vekili, ~%0.5 yonetim ucreti farki). 2006 yok.
+# tufe_pct: TUIK Aralik/Aralik yillik TUFE (legalbank.net TUFE tablosu ile teyit edildi).
+# deposit_rate_pct: YAKLASIK yillik ortalama TL mevduat faizi. Agirligi %3 oldugu icin sonuca etkisi +-0.3 puandan az. TCMB EVDS ile degistirilmeli.
