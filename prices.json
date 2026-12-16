@@ -1,8 +1,19 @@
 {
-  "status": "seed",
-  "note": "Elle girilmiş başlangıç değerleri. İlk zamanlanmış çalıştırmada scripts/fetch_prices.py bunları canlı değerlerle değiştirir.",
-  "updated_at": "2026-12-15T20:00:00Z",
-  "usd_try": {"value": 51.24, "source": "open.er-api.com", "fetched_at": "2026-12-14T00:00:00Z"},
-  "gold_try_gram": {"value": 6038, "source": "BloombergHT (elle)", "fetched_at": "2026-12-11T00:00:00Z"},
-  "silver_try_gram": {"value": 75, "source": "CNBC-e (elle)", "fetched_at": "2026-12-08T00:00:00Z"}
+  "status": "live",
+  "updated_at": "2026-12-16T14:08:42Z",
+  "usd_try": {
+    "value": 51.2733,
+    "source": "open.er-api.com",
+    "fetched_at": "2026-12-16T14:08:42Z"
+  },
+  "gold_try_gram": {
+    "value": 6003.47,
+    "source": "gold-api.com x USD/TRY",
+    "fetched_at": "2026-12-16T14:08:42Z"
+  },
+  "silver_try_gram": {
+    "value": 69.37,
+    "source": "gold-api.com x USD/TRY",
+    "fetched_at": "2026-12-16T14:08:42Z"
+  }
 }
