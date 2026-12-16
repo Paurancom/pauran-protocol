@@ -10,10 +10,10 @@
     "Precious_Metals": 0.1
   },
   "smoothing": "3-month moving average",
-  "generated_at": "2026-11-03T21:41:13Z",
+  "generated_at": "2026-12-16T08:30:00Z",
   "period_start": "1960-03",
-  "period_end": "2026-10",
-  "total_months": 800,
+  "period_end": "2026-11",
+  "total_months": 801,
   "data": [
     {
       "Date": "1960-03",
@@ -7209,11 +7209,20 @@
     {
       "Date": "2026-10",
       "Energy": 159.6,
-      "Food": 121.9,
+      "Food": 121.6,
       "Metals": 143.1,
       "Precious_Metals": 317.6,
-      "Pauran_raw": 155.37,
-      "Pauran": 154.28
+      "Pauran_raw": 155.25,
+      "Pauran": 154.24
+    },
+    {
+      "Date": "2026-11",
+      "Energy": 127.7,
+      "Food": 118.2,
+      "Metals": 135.4,
+      "Precious_Metals": 290.1,
+      "Pauran_raw": 142.45,
+      "Pauran": 151.75
     }
   ]
 }
