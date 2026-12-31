@@ -1,19 +1,19 @@
 {
   "status": "live",
-  "updated_at": "2026-12-31T01:06:09Z",
+  "updated_at": "2026-12-31T09:31:55Z",
   "usd_try": {
     "value": 51.744,
     "source": "open.er-api.com",
-    "fetched_at": "2026-12-31T01:06:09Z"
+    "fetched_at": "2026-12-31T09:31:55Z"
   },
   "gold_try_gram": {
-    "value": 5848.47,
+    "value": 5944.71,
     "source": "gold-api.com x USD/TRY",
-    "fetched_at": "2026-12-31T01:06:09Z"
+    "fetched_at": "2026-12-31T09:31:55Z"
   },
   "silver_try_gram": {
-    "value": 66.94,
+    "value": 70.37,
     "source": "gold-api.com x USD/TRY",
-    "fetched_at": "2026-12-31T01:06:09Z"
+    "fetched_at": "2026-12-31T09:31:55Z"
   }
 }
